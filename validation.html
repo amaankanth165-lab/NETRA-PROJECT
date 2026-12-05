@@ -1,0 +1,74 @@
+<html>
+    <head>
+        <title>Form Validation</title>
+        <script>
+            function formvalidation(){
+                var pwd=document.getElementById("pwd").value;
+                var cpwd=document.getElementById("cpwd").value;
+                var domain=document.getElementById("domain").value;
+                var gender=document.getElementById("gender").value;
+                var hobbies=document.getElementById("hobbies").value;
+                var dept=document.getElementById("dept").value;
+                if(name===""){
+                    alert("Name must be filled out");
+                    return false;
+                }
+                if(pwd===""){
+                    alert("Password is required");
+                    return false;
+                }
+                if(cpwd===""){
+                    alert("Confirm Password is required");
+                    return false;
+                }
+                if(cpwd===""){
+                    alert("Confirm password and password must be matched");
+                    return false;
+                }
+                if(domain===""){
+                    alert("Domain is required");
+                    return false;
+                }
+                if(gender===""){
+                    alert("select Gender");
+                    return false;
+                }
+                if(hobbies.length===""){
+                    alert("Select at least one hobby");
+                    return false;
+                }
+                if(dept===""){
+                    alert("Dept is required");
+                    return false;
+                }
+                alert("Registration successful");
+                return true;
+            }
+        </script>
+    </head>
+    <body>
+        <center>
+            <h2>Registration Form</h2>
+        </center>
+        <form action="success.html" method="get" onsubmit="return formvalidation()">
+            Name: <input type="text" id="name"><br>
+            Password: <input type="password" id="pwd"><br>
+            Confirm Password: <input type="password" id="cpwd"><br>
+            Domain: <textarea id="domain" rows="5" cols="30"></textarea><br>
+            Gender: <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female">Female<br>
+            Hobbies <input type="checkbox" name="hobbies" value="MMA">MMA
+            <input type="checkbox" name="hobbies" value="football">Football
+            <input type="checkbox" name="hobbies" value="swimming">Swimming<br>
+            Department: <select name="dept" id="dept">
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="AI&DS">AI&DS</option>
+                <option value="CSIT">CSIT</option>
+            </select><br><br>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+    </body>
+</html>
